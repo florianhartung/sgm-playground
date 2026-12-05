@@ -1,0 +1,7 @@
+[package]
+name = "sgm"
+description = "Semi-global matching for bare-metal systems"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

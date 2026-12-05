@@ -1,0 +1,4 @@
+*.rs diff=rust
+
+flake.lock linguist-generated=false
+Cargo.lock linguist-generated=false
